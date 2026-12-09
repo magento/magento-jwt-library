@@ -53,9 +53,6 @@
         "symfony/http-client": "^5.4|^6.0|^7.0",
         "symfony/polyfill-mbstring": "^1.12"
     },
-    "replace": {
-        "web-token/jwt-library": "self.version"
-    },
     "conflict": {
         "spomky-labs/jose": "*",
         "web-token/jwt-framework": "*"
